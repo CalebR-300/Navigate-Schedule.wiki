@@ -1,2 +1,3 @@
 # The Spreadsheet
-![](http://imgbox.com/2rWnITz0)
+![The spreadsheet without values.](https://images2.imgbox.com/49/6c/2rWnITz0_o.jpg)
+Every column within the input section represents a point that the NPC must traverse. If the '**schedule**' variable **has a value**, that means the point is a **major point**, the start point at that time, and the end point for the previous point. If '**schedule**' is assigned as **-1**, then it is merely a **navigational point**. 
