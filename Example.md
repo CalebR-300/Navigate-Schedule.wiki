@@ -15,6 +15,6 @@ So, in this demonstration, we want our NPC to start at the chair, dance at the j
 
 **Column F:** Why isn't there another point? Because the navigational code works in a loop, the last point in the day will arrive at the first point in the day.
 
-Keep in mind this is a very basic example, you can assign way more way more schedule points, and you can use multiple navigational points in a row to reach a destination.
+Keep in mind this is a very basic example, you can assign way more schedule points, and you can use multiple navigational points in a row to reach a destination.
 
 _*Upcoming feature, not shown: I'm in the process of writing 'delays' into navigational points, which will cause the NPC to pause for the duration specified in the delay. The NPC will use the rotation and animation during the delay, meaning that in these cases, animation and rotation would be relevant._
