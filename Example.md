@@ -11,7 +11,7 @@ So, in this demonstration, we want our NPC to start at the chair, dance at the j
 
 **Column D:** This is the jukebox, the end point of the previous navigation, and the start point of the NPC's next move. Because they will leave at night, schedule is 12000 (18:00). Location is the block adjacent to the jukebox (otherwise the NPC would stand on it). Rotation is south (360) to face the jukebox, and animation is dance (5).
 
-**Column E:** Once again, to return to distance is too far to return in one step; use a navigational point! Once again, schedule is -1, specify the location of the point, and ignore rotation and animation (0)*.
+**Column E:** Once again, the return distance is too far to return in one step; use a navigational point! Once again, schedule is -1, specify the location of the point, and ignore rotation and animation (0)*.
 
 **Column F:** Why isn't there another point? Because the navigational code works in a loop, the last point in the day will arrive at the first point in the day.
 
