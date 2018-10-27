@@ -12,7 +12,7 @@ The direction the NPC should face on arrival of point. **West = 90, North = 180,
 ### Animation
 The animation the NPC will play on arrival of point. **0 = normal, 1 = sit, 2 = sleep, 3 = hug/zombie pose, 4 = sneak, 5 = dance, 6 = aim bow, 7= prone/crawl, 8 = point (right), 9 = look down, 10 = wave, 11 = bow, 12 = shake head, 13 = nod.**
 ### Delay
-The time in ticks that the NPC will wait at a point. Useful for quick stops that aren't time sensitive. _Will only be applied if schedule = -1._
+The time in ticks that the NPC will wait at a point. Useful for quick stops that aren't time sensitive. **E.g. 20 ticks = 1 second delay.** _Will only be applied if schedule = -1._
 ### Move Arms
 The NPC will move their arms upon arrival of point. **0 = N/A, 1 = right every interval, 2 = left every interval, 3 = alternate hands, 4 = right random, 5 = left random, 6 = either hand random** _Default interval is 40 ticks or 2 seconds_
 ### Item Left/Right
@@ -39,4 +39,4 @@ When set to true, NPC will check all item and armour variables for typos on NPC 
 ### SwingInterval
 This is how often an NPC will swing their arm when assigned to do so. Lower numbers will swing faster, higher slower. Don't set lower than 20, unless you like lag.
 # Future Plans
-In future versions, I aim to merge the schedule and delay variables (schedule positive, delay negative). The toX, toY, and toZ variables will be merged into nested arrays (toXYZ [x,y,z]). Also considering the option for alternate routes, but not 100% sure how to implement yet.
+In future versions, I aim to merge the schedule and delay variables (schedule positive, delay negative). The toX, toY, and toZ variables will be merged into nested arrays (toXYZ [x,y,z]). Also considering the option for alternate routes, but not 100% sure how to implement yet. I will also modify the code so that animation/item/armour data can be assigned at navigational points.
